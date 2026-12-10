@@ -95,17 +95,17 @@ except InvalidAgeError:
 class OutOfStockError(Exception):
     pass
 
-def buy(quantity):
-    stock = 10
-    if quantity > stock:
-        raise OutOfStockError("the item is out of stock")
-    stock = stock - quantity
-    return f"{quantity} items purchased. Remaining stock is {stock}"
-try:
-    result = buy(15)
-    print(result)
-except OutOfStockError:
-    print("Product is out of stock")
+# def buy(quantity):
+#     stock = 10
+#     if quantity > stock:
+#         raise OutOfStockError("the item is out of stock")
+#     stock = stock - quantity
+#     return f"{quantity} items purchased. Remaining stock is {stock}"
+# try:
+#     result = buy(15)
+#     print(result)
+# except OutOfStockError:
+#     print("Product is out of stock")
 
 
 #exsisting username error
@@ -122,8 +122,38 @@ except check:
 
 
 
+# a = int(input())
+# b=int(input())
+# print(a/b)
+# try:
+#     a = int(input())
+#     b=int(input())
+#     print(a/b)
+# except ZeroDivisionError as e:
+#     print(e)
+#     print("code has zero division error")
+# else:
+#     print("code doesn't have any error")
+
+# finally:
+#     print("code executed")
 
 
+def buy(quantity):
+    stock=10
+    if quantity>stock:
+        raise OutOfStockError("the item is out of stoeck")
+    stock=stock-quantity
+    return f"{quantity}items are purchased,remaining stock is {stock}"
+try:
+    result=buy(7)
+    print(result)
+except OutOfStockError:
+    print("product is out of stock")
+else:
+    print("product is purchased")
+finally:
+    print("code executed")
 
 
     
