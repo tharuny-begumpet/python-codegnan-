@@ -50,11 +50,13 @@ else:
     print(c)  
 
 
-#vowel
-alphabets=input("enter any character")
-vowels='a','e','i','o','u'
-if :
-    print(vowels)
+# Program to check whether a character is a vowel or not
+
+alphabet = input("Enter any character: ").lower()
+
+vowels = ('a', 'e', 'i', 'o', 'u')
+
+if alphabet in vowels:
+    print("It is a vowel")
 else:
-    print("nothing") 
-    
+    print("It is not a vowel")
