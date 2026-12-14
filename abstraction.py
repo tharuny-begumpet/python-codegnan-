@@ -87,7 +87,7 @@ class Socialmedia(ABC):
         pass
     @abstractmethod
     def calls(self):
-        pass
+        pass 
     @abstractmethod
     def status(self):
         pass
